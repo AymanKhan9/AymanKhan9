@@ -14,7 +14,9 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 ### Fixing upstream
 
 <!-- merged starts -->
-[62 merged pull requests](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) upstream, including 40 in [pingdotgg/t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) and 13 in [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged). Latest:
+[![merged PRs upstream: 62](https://img.shields.io/badge/merged_PRs_upstream-62-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 40 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-40_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 13 merged](https://img.shields.io/badge/stablyai%2Forca-13_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 506](https://img.shields.io/badge/contributions_last_year-506-0969da?style=flat-square)](https://github.com/AymanKhan9)
+
+Latest merged:
 
 - [`orca#53266`](https://github.com/stablyai/orca/pull/53266) — resume a paused automation at its next future occurrence
 - [`orca#53268`](https://github.com/stablyai/orca/pull/53268) — let the terminal font size field accept typed values
