@@ -1,31 +1,21 @@
-<samp>
+**Ayman Khan.** I build tools for AI agents, and fix bugs in open-source projects.
 
-i build things for coding agents, and fix bugs in the tools i use to build them.
+[x.com/AymanKhan90](https://x.com/AymanKhan90) · [aymankhan.ak6@gmail.com](mailto:aymankhan.ak6@gmail.com)
 
-**→ <a href="https://x.com/AymanKhan90">x.com/AymanKhan90</a> &nbsp;·&nbsp; <a href="mailto:aymankhan.ak6@gmail.com">aymankhan.ak6@gmail.com</a> &nbsp;·&nbsp; <a href="https://usecloudly.dev">usecloudly.dev</a>**
+### Building
 
-<br>
+- **[Cloudly](https://github.com/AymanKhan9/Cloudly)** — self-hosted Claude Code, Codex, Gemini CLI or any ACP agent. Tests run in their own container before the PR opens, and an egress proxy keeps API keys out of the sandbox. [usecloudly.dev](https://usecloudly.dev) · [demo](https://usecloudly.dev/#demo)
+- **[Deja](https://github.com/AymanKhan9/deja-hydradb)** — preloads MCP tools learned from similar past tasks. On 192 held-out Claude Code tasks, Claude called every needed tool 9.9 percentage points more often than with its own tool search, on about 1/13 of the input tokens. [demo](https://deja-hydradb.vercel.app)
+- **[hopguard](https://github.com/AymanKhan9/hopguard)** — signed Ed25519 delegation tokens for agents. Each hop can only narrow the scope, and the chain verifies offline, which stops confused-deputy attacks. Pre-release, unaudited.
+- **[ClearToPay](https://github.com/AymanKhan9/ClearToPay)** — an accounts-payable agent with a policy hook on every money-moving tool call. In a mock-ERP demo it stopped a bank-detail swap from a compromised vendor thread and paid all 4 legitimate invoices.
 
-**making**
-
-- <a href="https://github.com/AymanKhan9/Cloudly">cloudly</a> runs coding agents on your own server and hands back a pull request whose tests actually ran
-- <a href="https://github.com/AymanKhan9/deja-hydradb">deja</a> remembers which MCP tools past tasks needed. beat claude code's tool search by 9.9 points
-- <a href="https://github.com/AymanKhan9/hopguard">hopguard</a> signed delegation tokens, so a sub-agent can check who really asked
-- <a href="https://github.com/AymanKhan9/ClearToPay">cleartopay</a> an accounts-payable agent that won't wire money to a fraudster
-
-<br>
-
-**merged upstream lately**
+### Fixing upstream
 
 <!-- merged starts -->
-- <a href="https://github.com/stablyai/orca/pull/53266">orca#53266</a> resume a paused automation at its next future occurrence
-- <a href="https://github.com/stablyai/orca/pull/53268">orca#53268</a> let the terminal font size field accept typed values
-- <a href="https://github.com/stablyai/orca/pull/53273">orca#53273</a> carry formatBytes rounding into the next unit and precision band
-- <a href="https://github.com/stablyai/orca/pull/53275">orca#53275</a> keep approval summaries from splitting a surrogate pair
-- <a href="https://github.com/stablyai/orca/pull/53213">orca#53213</a> reject an unsupported --format for screenshot and full-screenshot
-- <a href="https://github.com/stablyai/orca/pull/53215">orca#53215</a> always run Claude system sign-in in Windows cmd.exe
+[62 merged pull requests](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) upstream, including 40 in [pingdotgg/t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) and 13 in [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged). Latest:
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9">all 62 merged →</a>
+- [`orca#53266`](https://github.com/stablyai/orca/pull/53266) — resume a paused automation at its next future occurrence
+- [`orca#53268`](https://github.com/stablyai/orca/pull/53268) — let the terminal font size field accept typed values
+- [`orca#53273`](https://github.com/stablyai/orca/pull/53273) — carry formatBytes rounding into the next unit and precision band
+- [`orca#53275`](https://github.com/stablyai/orca/pull/53275) — keep approval summaries from splitting a surrogate pair
 <!-- merged ends -->
-
-</samp>
