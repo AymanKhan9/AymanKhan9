@@ -1,10 +1,10 @@
 <samp>
 
-hi, i'm ayman. cs student. i build things for coding agents, and fix bugs in the tools i use to build them.
+i build things for coding agents, and fix bugs in the tools i use to build them.
 
-<a href="https://usecloudly.dev">usecloudly.dev</a> · <a href="https://x.com/AymanKhan90">x</a> · <a href="mailto:aymankhan.ak6@gmail.com">email</a>
+**→ <a href="https://x.com/AymanKhan90">x.com/AymanKhan90</a> &nbsp;·&nbsp; <a href="mailto:aymankhan.ak6@gmail.com">aymankhan.ak6@gmail.com</a> &nbsp;·&nbsp; <a href="https://usecloudly.dev">usecloudly.dev</a>**
 
-<table><tr><td valign="top" width="50%">
+<br>
 
 **making**
 
@@ -13,7 +13,7 @@ hi, i'm ayman. cs student. i build things for coding agents, and fix bugs in the
 - <a href="https://github.com/AymanKhan9/hopguard">hopguard</a> signed delegation tokens, so a sub-agent can check who really asked
 - <a href="https://github.com/AymanKhan9/ClearToPay">cleartopay</a> an accounts-payable agent that won't wire money to a fraudster
 
-</td><td valign="top" width="50%">
+<br>
 
 **merged upstream lately**
 
@@ -27,7 +27,5 @@ hi, i'm ayman. cs student. i build things for coding agents, and fix bugs in the
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9">all 62 merged →</a>
 <!-- merged ends -->
-
-</td></tr></table>
 
 </samp>
