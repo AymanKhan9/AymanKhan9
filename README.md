@@ -1,27 +1,33 @@
-# Ayman Khan
+<samp>
 
-I build infrastructure for AI agents: where they run, what they're allowed to do, and whether they actually did the work.
+hi, i'm ayman. cs student. i build things for coding agents, and fix bugs in the tools i use to build them.
 
-CS student and open-source contributor. [X](https://x.com/AymanKhan90) · [Email](mailto:aymankhan.ak6@gmail.com)
+<a href="https://usecloudly.dev">usecloudly.dev</a> · <a href="https://x.com/AymanKhan90">x</a> · <a href="mailto:aymankhan.ak6@gmail.com">email</a>
 
-## Selected work
+<table><tr><td valign="top" width="50%">
 
-| Project | What it does |
-|---|---|
-| **[Cloudly](https://github.com/AymanKhan9/Cloudly)** | Self-hosted cloud coding agents. Hand a task to Claude Code, Codex or Gemini CLI running on your own VM and get back a pull request whose tests actually ran. Agent keys never enter the sandbox. [usecloudly.dev](https://usecloudly.dev) |
-| **[Deja](https://github.com/AymanKhan9/deja-hydradb)** | Learned tool loadouts for agents, on HydraDB. Past tasks vote for the MCP tools a new task needs: 9.9 points better than Claude Code's own tool search, at a thirteenth of the tokens. |
-| **[hopguard](https://github.com/AymanKhan9/hopguard)** | Signed delegation tokens for multi-agent systems. Any agent can verify, offline and in microseconds, who authorised an action and within what scope. Pre-release, not yet audited. |
-| **[ClearToPay](https://github.com/AymanKhan9/ClearToPay)** | An accounts-payable agent that can't be talked into paying a fraudster. Every money-moving tool call passes a policy check, so a forged bank-detail change is blocked instead of paid. |
+**making**
 
-## Open source
+- <a href="https://github.com/AymanKhan9/Cloudly">cloudly</a> runs coding agents on your own server and hands back a pull request whose tests actually ran
+- <a href="https://github.com/AymanKhan9/deja-hydradb">deja</a> remembers which MCP tools past tasks needed. beat claude code's tool search by 9.9 points
+- <a href="https://github.com/AymanKhan9/hopguard">hopguard</a> signed delegation tokens, so a sub-agent can check who really asked
+- <a href="https://github.com/AymanKhan9/ClearToPay">cleartopay</a> an accounts-payable agent that won't wire money to a fraudster
 
-62 merged pull requests into tools I use every day, mostly bug fixes, accessibility and localisation.
+</td><td valign="top" width="50%">
 
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code): 40 merged
-- [stablyai/orca](https://github.com/stablyai/orca): 13 merged
+**merged upstream lately**
 
-[All merged PRs](https://github.com/pulls?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9)
+<!-- merged starts -->
+- <a href="https://github.com/stablyai/orca/pull/53266">orca#53266</a> resume a paused automation at its next future occurrence
+- <a href="https://github.com/stablyai/orca/pull/53268">orca#53268</a> let the terminal font size field accept typed values
+- <a href="https://github.com/stablyai/orca/pull/53273">orca#53273</a> carry formatBytes rounding into the next unit and precision band
+- <a href="https://github.com/stablyai/orca/pull/53275">orca#53275</a> keep approval summaries from splitting a surrogate pair
+- <a href="https://github.com/stablyai/orca/pull/53213">orca#53213</a> reject an unsupported --format for screenshot and full-screenshot
+- <a href="https://github.com/stablyai/orca/pull/53215">orca#53215</a> always run Claude system sign-in in Windows cmd.exe
 
-## Tools
+<a href="https://github.com/pulls?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9">all 62 merged →</a>
+<!-- merged ends -->
 
-TypeScript, Python, JavaScript, C++ · Next.js, Node.js, MongoDB, Docker, GitHub Actions, PyTorch
+</td></tr></table>
+
+</samp>
