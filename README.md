@@ -8,7 +8,6 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 
 - **[Cloudly](https://github.com/AymanKhan9/Cloudly)** — self-hosted Claude Code, Codex, Gemini CLI or any ACP agent. Tests run in their own container before the PR opens, and an egress proxy keeps API keys out of the sandbox. [usecloudly.dev](https://usecloudly.dev) · [demo](https://usecloudly.dev/#demo)
 - **[Deja](https://github.com/AymanKhan9/deja-hydradb)** — preloads MCP tools learned from similar past tasks. On 192 held-out Claude Code tasks, Claude called every needed tool 9.9 percentage points more often than with its own tool search, on about 1/13 of the input tokens. [demo](https://deja-hydradb.vercel.app)
-- **[hopguard](https://github.com/AymanKhan9/hopguard)** — signed Ed25519 delegation tokens for agents. Each hop can only narrow the scope, and the chain verifies offline, which stops confused-deputy attacks. Pre-release, unaudited.
 - **[ClearToPay](https://github.com/AymanKhan9/ClearToPay)** — an accounts-payable agent with a policy hook on every money-moving tool call. In a mock-ERP demo it stopped a bank-detail swap from a compromised vendor thread and paid all 4 legitimate invoices.
 
 ### Fixing upstream
