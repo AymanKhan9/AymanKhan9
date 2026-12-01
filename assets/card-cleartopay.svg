@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="ClearToPay: Guardrails for an agent that moves money">
+  <defs>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#d29922"/><stop offset="1" stop-color="#f2cc60"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#131a2a"/></linearGradient>
+    <clipPath id="r"><rect width="420" height="190" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="420" height="190" fill="url(#bg)"/>
+    <rect width="420" height="4" fill="url(#a)"/>
+    <circle cx="400" cy="-10" r="90" fill="#d29922" opacity="0.10"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="189" rx="12" fill="none" stroke="#30363d"/>
+  <text x="28" y="44" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#f0f6fc">ClearToPay</text>
+  <text x="392" y="42" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#f2cc60" text-anchor="end">↗</text>
+  <text x="28" y="68" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f2cc60">Guardrails for an agent that moves money</text>
+  <text x="28" y="104" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c9d1d9">Every payment tool call passes a policy check, so</text>
+  <text x="28" y="125" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c9d1d9">a forged bank-detail change is blocked instead</text>
+  <text x="28" y="146" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c9d1d9">of paid.</text>
+  <circle cx="34" cy="166" r="5" fill="#3178c6"/>
+  <text x="46" y="170" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8b949e">TypeScript</text>
+  <text x="392" y="170" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6e7681" text-anchor="end">Claude Code  ·  Failproof AI</text>
+</svg>
