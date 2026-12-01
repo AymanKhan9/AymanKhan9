@@ -1,4 +1,6 @@
-**Ayman Khan.** I build tools for AI agents, and fix bugs in open-source projects.
+## Hi, I'm Ayman Khan
+
+AI and full-stack engineer. I build tools for AI agents, and I love contributing to open source.
 
 [x.com/AymanKhan90](https://x.com/AymanKhan90) · [aymankhan.ak6@gmail.com](mailto:aymankhan.ak6@gmail.com)
 
