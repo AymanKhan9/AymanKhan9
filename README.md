@@ -13,12 +13,12 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 ### Fixing upstream
 
 <!-- merged starts -->
-[![merged PRs upstream: 71](https://img.shields.io/badge/merged_PRs_upstream-71-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 40 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-40_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 22 merged](https://img.shields.io/badge/stablyai%2Forca-22_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 562](https://img.shields.io/badge/contributions_last_year-562-0969da?style=flat-square)](https://github.com/AymanKhan9)
+[![merged PRs upstream: 71](https://img.shields.io/badge/merged_PRs_upstream-71-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 40 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-40_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 22 merged](https://img.shields.io/badge/stablyai%2Forca-22_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 565](https://img.shields.io/badge/contributions_last_year-565-0969da?style=flat-square)](https://github.com/AymanKhan9)
 
 Latest merged:
 
+- [`selfgraph#89`](https://github.com/hydra-db/selfgraph/pull/89) — Stop context assembly at the first line that overflows the budget
 - [`orca#65843`](https://github.com/stablyai/orca/pull/65843) — use semantic theme tokens in BrowserPageGrabToast
 - [`orca#65864`](https://github.com/stablyai/orca/pull/65864) — use semantic status tokens instead of -400 colors that fail light-mode contrast
 - [`orca#65832`](https://github.com/stablyai/orca/pull/65832) — reject an empty --kind instead of creating a git project
-- [`orca#65814`](https://github.com/stablyai/orca/pull/65814) — use theme popover tokens and responsive width in browser and PDF find bars
 <!-- merged ends -->
