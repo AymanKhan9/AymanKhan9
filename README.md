@@ -17,8 +17,8 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 
 Latest merged:
 
+- [`selfgraph#148`](https://github.com/hydra-db/selfgraph/pull/148) — Parse CLI and settings JSON strictly, keeping NaN and Infinity flag values as text
+- [`selfgraph#177`](https://github.com/hydra-db/selfgraph/pull/177) — Store and read whole-number floats as ints, matching TypeScript
 - [`selfgraph#89`](https://github.com/hydra-db/selfgraph/pull/89) — Stop context assembly at the first line that overflows the budget
 - [`orca#65843`](https://github.com/stablyai/orca/pull/65843) — use semantic theme tokens in BrowserPageGrabToast
-- [`orca#65864`](https://github.com/stablyai/orca/pull/65864) — use semantic status tokens instead of -400 colors that fail light-mode contrast
-- [`orca#65832`](https://github.com/stablyai/orca/pull/65832) — reject an empty --kind instead of creating a git project
 <!-- merged ends -->
