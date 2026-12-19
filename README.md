@@ -13,12 +13,12 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 ### Fixing upstream
 
 <!-- merged starts -->
-[![merged PRs upstream: 71](https://img.shields.io/badge/merged_PRs_upstream-71-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 40 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-40_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 22 merged](https://img.shields.io/badge/stablyai%2Forca-22_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 567](https://img.shields.io/badge/contributions_last_year-567-0969da?style=flat-square)](https://github.com/AymanKhan9)
+[![merged PRs upstream: 75](https://img.shields.io/badge/merged_PRs_upstream-75-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 44 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-44_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 22 merged](https://img.shields.io/badge/stablyai%2Forca-22_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 580](https://img.shields.io/badge/contributions_last_year-580-0969da?style=flat-square)](https://github.com/AymanKhan9)
 
 Latest merged:
 
-- [`selfgraph#148`](https://github.com/hydra-db/selfgraph/pull/148) — Parse CLI and settings JSON strictly, keeping NaN and Infinity flag values as text
-- [`selfgraph#177`](https://github.com/hydra-db/selfgraph/pull/177) — Store and read whole-number floats as ints, matching TypeScript
-- [`selfgraph#89`](https://github.com/hydra-db/selfgraph/pull/89) — Stop context assembly at the first line that overflows the budget
-- [`orca#65843`](https://github.com/stablyai/orca/pull/65843) — use semantic theme tokens in BrowserPageGrabToast
+- [`t3code#59642`](https://github.com/pingdotgg/t3code/pull/59642) — reuse section keys for grouped thread move availability
+- [`t3code#59521`](https://github.com/pingdotgg/t3code/pull/59521) — recognize block comments before import paths
+- [`t3code#59523`](https://github.com/pingdotgg/t3code/pull/59523) — recognize import paths on the next diff line
+- [`t3code#59522`](https://github.com/pingdotgg/t3code/pull/59522) — ignore line-commented imports in review order
 <!-- merged ends -->
