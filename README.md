@@ -13,12 +13,12 @@ AI and full-stack engineer. I build tools for AI agents, and I love contributing
 ### Fixing upstream
 
 <!-- merged starts -->
-[![merged PRs upstream: 77](https://img.shields.io/badge/merged_PRs_upstream-77-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 44 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-44_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 24 merged](https://img.shields.io/badge/stablyai%2Forca-24_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 676](https://img.shields.io/badge/contributions_last_year-676-0969da?style=flat-square)](https://github.com/AymanKhan9)
+[![merged PRs upstream: 79](https://img.shields.io/badge/merged_PRs_upstream-79-2ea043?style=flat-square)](https://github.com/search?q=is%3Apr+author%3AAymanKhan9+is%3Amerged+-user%3AAymanKhan9&type=pullrequests) [![pingdotgg/t3code: 44 merged](https://img.shields.io/badge/pingdotgg%2Ft3code-44_merged-8957e5?style=flat-square)](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![stablyai/orca: 26 merged](https://img.shields.io/badge/stablyai%2Forca-26_merged-8957e5?style=flat-square)](https://github.com/stablyai/orca/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![hydra-db/selfgraph: 3 merged](https://img.shields.io/badge/hydra--db%2Fselfgraph-3_merged-8957e5?style=flat-square)](https://github.com/hydra-db/selfgraph/pulls?q=is%3Apr%20author%3AAymanKhan9%20is%3Amerged) [![contributions last year: 851](https://img.shields.io/badge/contributions_last_year-851-0969da?style=flat-square)](https://github.com/AymanKhan9)
 
 Latest merged:
 
+- [`orca#85940`](https://github.com/stablyai/orca/pull/85940) — list chat-only agents in the in-chat agent switcher
+- [`orca#85096`](https://github.com/stablyai/orca/pull/85096) — let paired servers clear issue and pull request descriptions
 - [`orca#65826`](https://github.com/stablyai/orca/pull/65826) — share one IntersectionObserver across PR check cells and stabilize callback
 - [`orca#65839`](https://github.com/stablyai/orca/pull/65839) — reuse shared ResizeObserver across bot item components
-- [`t3code#59642`](https://github.com/pingdotgg/t3code/pull/59642) — reuse section keys for grouped thread move availability
-- [`t3code#59521`](https://github.com/pingdotgg/t3code/pull/59521) — recognize block comments before import paths
 <!-- merged ends -->
